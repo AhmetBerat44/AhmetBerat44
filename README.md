@@ -18,6 +18,7 @@ part is.
 
 | Project | What it is | Worth a look because |
 | --- | --- | --- |
+| [Course Registration System](https://github.com/AhmetBerat44/university-projects/tree/main/cmpe250-data-structures/hw2-course-registration) | Registration engine + campus map | Two shortest-path strategies on one graph: cached Dijkstra distance vectors for buildings queried over and over, bidirectional Dijkstra for one-off pairs. Schedules are a treap, waiting lists are heaps that know their own index |
 | [Pac-Man](https://github.com/AhmetBerat44/university-projects/tree/main/cmpe160-intro-to-cs/hw3-pacman) | Pac-Man remake in Java | Three ghosts share one BFS pathfinder and differ only in the tile they target: direct pursuit, a 60/40 mix of pursuit and random movement, and the maze corner nearest the player |
 | [Real Estate System](https://github.com/AhmetBerat44/university-projects/tree/main/cmpe250-data-structures/hw1-real-estate-system) | Command-driven listing engine | An AVL tree carrying subtree price sums and counts answers ranked search and range queries in `O(log n)`; the hash map underneath is written from scratch |
 | [Super Mario Bros.](https://github.com/AhmetBerat44/university-projects/tree/main/cmpe160-intro-to-cs/hw2-super-mario-bros) | Side-scrolling platformer | Four levels where layouts, coins, pipes and portals are all data files — a new level needs no code change |
